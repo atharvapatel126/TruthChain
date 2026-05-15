@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+artifacts/
+cache/
+.env
+dist/
+build/
+client/dist/
+.DS_Store
+coverage/
+typechain-types/
